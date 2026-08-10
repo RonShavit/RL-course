@@ -1,0 +1,2 @@
+Function Chosen - egocentric: agent can see the agecent tiles (diagonal and itself included).
+This functions was chosen because it can see in all directions around the agent, meaning he has a better observation for his next action (i. e. state of tile below can make the decision to move down look more\less favorable).

@@ -1,0 +1,22 @@
+hyper parameter     |value
+--------------------------
+time budget (short) |1s
+time nudget (long)  |20s
+num runs            |30
+max rollout depth   |100
+gamma               |0.99
+c                   |1
+n particles         |500 
+
+
+
+Heuristic functions used
+-------------------------
+These function were used during the rollout phase of the POMCP.
+
+Random: The next action is chosen randomly with equal probablities for all four actions
+Distance: With D being the sum of all L1 distances for each box from a greedily assigned goal h(state) = gamma^D
+EMM: Taken from  A. Junghanns, J. Schaeffer, Sokoban: evaluating standard single-agent search techniques in the presence of deadlock, in: Canadian Conference on
+Artificial Intelligence, 1998, pp. 1–15 (Specificly from André G. Pereira, Marcus Ritt, Luciana S. Buriol, Optimal Sokoban solving using pattern databases with specific domain knowledge, Artificial Intelligence, Volume 227, 2015, Pages 52-70, where this function was mentioned),
+Distance function with the addition of taxing states where two stone are adjecent on the optimal path.
+Claude: Given by Claude, gamma^(6D + 8 + A) where A is the L1 distance the closes agent (or 2 agents for heavy boxes) need to travel to get to each box

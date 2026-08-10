@@ -1,0 +1,5 @@
+In general, it seem that the main determining factor for sucsses is the heuristic chosen for the rollout phase.
+However, it seems that the badget for the decision helps making better decisions and can improve succses rates.
+This makes sense as a larger budget allows more rollouts, which helps estimate the values of the states better.
+It also helps reducing the number of steps to the goal, However, with a good enough heuristic function (see Claude heuristic) it matters less,
+as the heuristic is good enough at evaluating the correct path to the goal

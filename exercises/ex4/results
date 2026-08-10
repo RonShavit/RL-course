@@ -1,0 +1,10 @@
+Heuristic+case\Budget   |1s mean |succsess% |succsess mean |std   |succsess std |20s mean |succsess% |succsess mean |std   | succsess std
+-----------------------------------------------------------------------------------------------------------------------------------------
+Random - single agent   |91.93   |20%       |59.67         |16.88 |9.54         |49.87    |90%       |44.30         |21.76 |14.35
+Random - dual agents    |100     |0%        |n\a           |0.0   |n\a          |100      |0%        |n\a           |0.0   |n\a
+Claude - single agent   |21.57   |100%      |21.57         |3.94  |3.94         |22.83    |100%      |22.83         |4.50  |4.50
+Claude - dual agents    |28.27   |100%      |28.27         |7.90  |7.90         |28.80    |100%      |28.80         |6.81  |6.81 
+Distance - single agent |54.60   |77%       |40.78         |30.81 |19.90        |37.37    |93%       |32.89         |21.20 |12.78
+Distance - dual agents  |100     |0%        |n\a           |0.0   |n\a          |95.50    |7%        |32.50         |17.17 |6.36
+EMM - single agent      |74.13   |70%       |63.05         |23.61 |19.45        |42.23    |97%       |40.24         |20.49 |18.01
+EMM - dual agents       |100     |0%        |n\a           |0.0   |n\a          |100      |0%        |n\a           |0.0   |n\a
